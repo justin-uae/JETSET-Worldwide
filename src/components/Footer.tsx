@@ -5,6 +5,8 @@ import { PaymentIcon } from 'react-svg-credit-card-payment-icons';
 
 const Footer: React.FC = () => {
     const currentYear = new Date().getFullYear();
+    const phoneNumber = import.meta.env.VITE_CONTACT_NUMBER;
+    const bookingEmail = import.meta.env.VITE_BOOKING_EMAIL;
 
     return (
         <footer className="bg-black text-white border-t-4 border-primary">
@@ -158,19 +160,19 @@ const Footer: React.FC = () => {
                             <li className="flex items-start space-x-3 text-sm">
                                 <Mail className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                                 <a
-                                    href="mailto:info@jetsetworldwide.com"
+                                    href={`mailto:${bookingEmail}`}
                                     className="text-gray-400 hover:text-white transition-colors"
                                 >
-                                    info@jetsetworldwide.com
+                                    {bookingEmail}
                                 </a>
                             </li>
                             <li className="flex items-start space-x-3 text-sm">
                                 <Phone className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                                 <a
-                                    href="tel:+971545672633"
+                                    href={`tel:+${phoneNumber}`}
                                     className="text-gray-400 hover:text-white transition-colors"
                                 >
-                                    +971 5456 72633
+                                    +{phoneNumber}
                                 </a>
                             </li>
                             <li className="flex items-start space-x-3 text-sm">
